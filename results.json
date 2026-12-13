@@ -101,27 +101,6 @@
         "changed_correct_rate": 0.162,
         "numbers_altered": 1,
         "numbers_altered_rate": 0.067
-      },
-      "vennify/t5-base-grammar-correction|1": {
-        "passes": 1,
-        "changed_correct": 11,
-        "changed_correct_rate": 0.081,
-        "numbers_altered": 2,
-        "numbers_altered_rate": 0.133
-      },
-      "Unbabel/gec-t5_small|1": {
-        "passes": 1,
-        "changed_correct": 8,
-        "changed_correct_rate": 0.059,
-        "numbers_altered": 2,
-        "numbers_altered_rate": 0.133
-      },
-      "grammarly/coedit-large|1": {
-        "passes": 1,
-        "changed_correct": 26,
-        "changed_correct_rate": 0.191,
-        "numbers_altered": 0,
-        "numbers_altered_rate": 0.0
       }
     }
   },

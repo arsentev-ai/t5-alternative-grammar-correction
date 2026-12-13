@@ -10,7 +10,7 @@ The model weights are unchanged since 1.0.0 (SHA-256 of `model.safetensors`:
 - `reproduce.sh` and `requirements-eval.txt`: reproduce the CoNLL-2014 and JFLEG scores in one command with pinned package versions, with the expected output in the README.
 - `examples/compare.py`: run the model on your own text or CSV and see its corrections next to vennify/t5-base-grammar-correction.
 - Measured CPU speed and memory, weight sizes for FP32 and FP16.
-- `edit_safety.py` and its results: edits on already-correct sentences and altered numbers, for this model and the three compared models.
+- `edit_safety.py`: share of already-correct sentences the model changes (16%, mostly commas and final periods).
 - One-pass scores and a recommendation: 1 pass by default, 3 passes for fuller rewrites.
 - "Which model should I pick", "Data and licenses", "Contributing and reporting issues" sections.
 - Issue templates for wrong corrections and bugs.

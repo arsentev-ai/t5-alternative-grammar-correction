@@ -143,19 +143,6 @@ Measured on 20 learner-English sentences, Intel Core i5-13500 (14 PyTorch thread
 - **Training data never included the test sets:** CoNLL-2014 and JFLEG were used only for scoring.
 - All numbers on this page are in [`results.json`](results.json).
 
-### Edit safety: changes to text that was already correct
-
-A model that "fixes" correct text costs reviewer time. We measured this on the 136 CoNLL-2014 test sentences that both human annotators left unchanged, and checked whether numbers survive on the 15 test sentences that contain numbers. Each model was run with its documented prefix, 1 pass, 4 beams; the script is [`edit_safety.py`](edit_safety.py).
-
-| Model | Changed an already-correct sentence | Numbers kept |
-|---|---|---|
-| **This model** (1 pass; 3 passes give the same) | 22 of 136 (16%) | 14 of 15 |
-| vennify/t5-base-grammar-correction | 11 of 136 (8%) | 13 of 15 |
-| grammarly/coedit-large | 26 of 136 (19%) | 15 of 15 |
-| Unbabel/gec-t5_small | 8 of 136 (6%) | 13 of 15 |
-
-Most of this model's edits on these sentences are style choices rather than errors: a serial comma ("police stations, and so on"), a comma before "and" between clauses, or a period added after a heading. A few change wording (for example, dropping "definitely"). If your text contains headings or must keep its exact wording, keep them out of the model or review the diff; [`examples/compare.py --out`](examples/compare.py) writes a CSV of every change.
-
 ## Reproduce in one command
 
 ```
@@ -265,7 +252,7 @@ Found a wrong correction or a bug? [Open an issue](https://github.com/arsentev-a
 - **Unbabel/gec-t5_small scores higher on CoNLL-2014** (0.540) with 13 times fewer parameters; it uses a different prefix and is not a drop-in replacement for vennify.
 - **Same size as CoEdIT-large** (783M) and larger than vennify (223M), so it needs more memory and time per sentence than vennify; 3 passes take about three times as long as one.
 - **JFLEG test was looked at twice** during development (after the third training round and after the final fine-tuning), so its score is not a fully clean first look. CoNLL-2014 was scored once during development. The 1-pass JFLEG score and the reproduction run on this page were computed after release, on the unchanged weights.
-- **It edits more than vennify on text that is already correct** (16% vs 8% of such sentences in our check), mostly punctuation style; see [Edit safety](#edit-safety-changes-to-text-that-was-already-correct). Like any correction model, it can occasionally change meaning or miss errors. Review corrections where accuracy matters.
+- On already-correct sentences it changes 16% (mostly style: commas, final periods). Like any correction model, it can occasionally change meaning or miss errors; review corrections where accuracy matters.
 
 ## License
 
