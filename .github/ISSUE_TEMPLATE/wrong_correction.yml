@@ -1,0 +1,45 @@
+name: Wrong correction
+description: The model changed a correct sentence, changed the meaning, or missed an error.
+title: "[wrong correction] "
+labels: ["wrong correction"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for reporting. Please share only text you are allowed to share publicly.
+  - type: textarea
+    id: input
+    attributes:
+      label: Input sentence
+      description: Exactly what you passed to the model, without the "grammar: " prefix.
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Model output
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected output
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What went wrong
+      options:
+        - Changed a sentence that was already correct
+        - Changed the meaning
+        - Changed a name, number or technical term
+        - Missed an error
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: settings
+    attributes:
+      label: Settings
+      description: Number of passes, num_beams, max_length, CPU/GPU, dtype.
+      placeholder: "passes=1, num_beams=4, max_length=128, CPU, float32"

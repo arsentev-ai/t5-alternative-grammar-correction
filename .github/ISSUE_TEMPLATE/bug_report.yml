@@ -1,0 +1,25 @@
+name: Bug report
+description: Loading, inference, evaluate.py or reproduce.sh does not work as documented.
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: Command you ran and the full error message.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      description: Output of `python -c "import torch, transformers, sys; print(sys.version, torch.__version__, transformers.__version__)"` and OS.
+    validations:
+      required: true

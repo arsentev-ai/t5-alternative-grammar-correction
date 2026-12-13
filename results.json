@@ -1,15 +1,141 @@
 {
   "model": "arsentev-ai/t5-alternative-grammar-correction",
-  "inference": {"prefix": "grammar: ", "passes": 3, "num_beams": 4, "max_length": 128},
+  "inference": {
+    "prefix": "grammar: ",
+    "passes": 3,
+    "num_beams": 4,
+    "max_length": 128
+  },
   "benchmarks": {
-    "conll2014_test": {"metric": "ERRANT F0.5", "sentences": 1312},
-    "jfleg_test": {"metric": "GLEU", "sentences": 747}
+    "conll2014_test": {
+      "metric": "ERRANT F0.5",
+      "sentences": 1312
+    },
+    "jfleg_test": {
+      "metric": "GLEU",
+      "sentences": 748
+    }
   },
   "models": {
-    "arsentev-ai/t5-alternative-grammar-correction": {"license": "MIT", "commercial_use": true, "parameters_m": 783, "conll2014_f05": 0.506, "jfleg_gleu": 0.595},
-    "vennify/t5-base-grammar-correction": {"license": "CC BY-NC-SA 4.0", "commercial_use": false, "parameters_m": 223, "conll2014_f05": 0.495, "jfleg_gleu": 0.660, "note": "trained on JFLEG, so its JFLEG score is not a held-out result"},
-    "grammarly/coedit-large": {"license": "CC BY-NC 4.0", "commercial_use": false, "parameters_m": 783, "conll2014_f05": 0.480, "jfleg_gleu": 0.587},
-    "Unbabel/gec-t5_small": {"license": "Apache-2.0", "commercial_use": true, "parameters_m": 61, "conll2014_f05": 0.540, "jfleg_gleu": 0.591}
+    "arsentev-ai/t5-alternative-grammar-correction": {
+      "license": "MIT",
+      "commercial_use": true,
+      "parameters_m": 783,
+      "conll2014_f05": 0.506,
+      "jfleg_gleu": 0.595
+    },
+    "vennify/t5-base-grammar-correction": {
+      "license": "CC BY-NC-SA 4.0",
+      "commercial_use": false,
+      "parameters_m": 223,
+      "conll2014_f05": 0.495,
+      "jfleg_gleu": 0.66,
+      "note": "trained on JFLEG, so its JFLEG score is not a held-out result"
+    },
+    "grammarly/coedit-large": {
+      "license": "CC BY-NC 4.0",
+      "commercial_use": false,
+      "parameters_m": 783,
+      "conll2014_f05": 0.48,
+      "jfleg_gleu": 0.587
+    },
+    "Unbabel/gec-t5_small": {
+      "license": "Apache-2.0",
+      "commercial_use": true,
+      "parameters_m": 61,
+      "conll2014_f05": 0.54,
+      "jfleg_gleu": 0.591
+    }
   },
-  "single_pass": {"conll2014_f05": 0.513, "note": "one pass scores higher on CoNLL-2014 and lower on JFLEG dev (0.543); the 3-pass setting was chosen on JFLEG dev before testing and was not changed afterwards"}
+  "single_pass": {
+    "conll2014_f05": 0.513,
+    "jfleg_gleu": 0.583,
+    "note": "one pass scores higher on CoNLL-2014 and lower on JFLEG; the 3-pass setting was chosen on JFLEG dev before testing and was not changed afterwards. The 1-pass JFLEG test score was computed after release on the unchanged weights."
+  },
+  "version": "1.0.1",
+  "weights_sha256": "401a740ff9be5dde1aa4fa0b50a81b07ad78c5526b92d1b28d254123e87e157a",
+  "recommended_inference": {
+    "passes": 1,
+    "num_beams": 4,
+    "max_length": 128,
+    "note": "1 pass by default (faster, higher CoNLL-2014); 3 passes for fuller fluency rewrites (higher JFLEG)"
+  },
+  "cpu_latency": {
+    "hardware": "Intel Core i5-13500, 14 PyTorch threads",
+    "dtype": "float32",
+    "num_beams": 4,
+    "sentences": 20,
+    "torch": "2.15.0+cpu",
+    "transformers": "5.27.1",
+    "passes_1": {
+      "one_by_one_s_per_sentence": 0.938,
+      "batch20_total_s": 5.95,
+      "batch20_s_per_sentence": 0.297
+    },
+    "passes_3": {
+      "one_by_one_s_per_sentence": 2.369,
+      "batch20_total_s": 17.47,
+      "batch20_s_per_sentence": 0.874
+    },
+    "peak_rss_gb": 3.94
+  },
+  "weights_size": {
+    "fp32_bytes": 3132668808,
+    "fp16_gb_calculated": 1.57
+  },
+  "edit_safety": {
+    "note": "CoNLL-2014 test: sentences both annotators left unchanged (changed_correct), and sentences containing numbers (numbers_altered). Script: edit_safety.py",
+    "n_unchanged_by_annotators": 136,
+    "n_with_numbers": 15,
+    "models": {
+      "arsentev-ai/t5-alternative-grammar-correction|1": {
+        "passes": 1,
+        "changed_correct": 22,
+        "changed_correct_rate": 0.162,
+        "numbers_altered": 1,
+        "numbers_altered_rate": 0.067
+      },
+      "arsentev-ai/t5-alternative-grammar-correction|3": {
+        "passes": 3,
+        "changed_correct": 22,
+        "changed_correct_rate": 0.162,
+        "numbers_altered": 1,
+        "numbers_altered_rate": 0.067
+      },
+      "vennify/t5-base-grammar-correction|1": {
+        "passes": 1,
+        "changed_correct": 11,
+        "changed_correct_rate": 0.081,
+        "numbers_altered": 2,
+        "numbers_altered_rate": 0.133
+      },
+      "Unbabel/gec-t5_small|1": {
+        "passes": 1,
+        "changed_correct": 8,
+        "changed_correct_rate": 0.059,
+        "numbers_altered": 2,
+        "numbers_altered_rate": 0.133
+      },
+      "grammarly/coedit-large|1": {
+        "passes": 1,
+        "changed_correct": 26,
+        "changed_correct_rate": 0.191,
+        "numbers_altered": 0,
+        "numbers_altered_rate": 0.0
+      }
+    }
+  },
+  "reproduction": {
+    "script": "reproduce.sh",
+    "jfleg_test_gleu_by_pass": [
+      0.583,
+      0.594,
+      0.595
+    ],
+    "conll2014_f05_by_pass": [
+      0.5129,
+      0.5069,
+      0.506
+    ]
+  }
 }

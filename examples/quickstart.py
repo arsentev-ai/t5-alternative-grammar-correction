@@ -10,8 +10,8 @@ tokenizer = AutoTokenizer.from_pretrained(NAME)
 model = AutoModelForSeq2SeqLM.from_pretrained(NAME).eval()
 
 
-def correct(texts, passes=3, batch_size=16):
-    """Correct a list of sentences. Each pass feeds the previous output back in."""
+def correct(texts, passes=1, batch_size=16):
+    """Correct a list of sentences. passes=3 feeds the output back in for fuller rewrites (see README)."""
     for _ in range(passes):
         out = []
         for i in range(0, len(texts), batch_size):

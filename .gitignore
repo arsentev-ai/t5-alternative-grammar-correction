@@ -3,3 +3,6 @@ __pycache__/
 .venv/
 *.safetensors
 *.bin
+conll14st-test-data/
+gleu.py
+safety_*.json

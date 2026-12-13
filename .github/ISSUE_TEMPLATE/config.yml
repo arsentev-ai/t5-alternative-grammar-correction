@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Model page on Hugging Face
+    url: https://huggingface.co/arsentev-ai/t5-alternative-grammar-correction
+    about: Model weights, inference widget and model card.
