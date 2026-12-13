@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://huggingface.co/arsentev-ai/t5-alternative-grammar-correction"><img alt="Hugging Face model" src="https://img.shields.io/badge/%F0%9F%A4%97%20model-t5--alternative--grammar--correction-ffcc4d"></a>
   <a href="https://github.com/arsentev-ai/t5-alternative-grammar-correction"><img alt="GitHub code and evaluation" src="https://img.shields.io/badge/GitHub-code%20%26%20evaluation-24292f?logo=github"></a>
-  <a href="https://doi.org/10.5281/zenodo.25154444"><img alt="DOI 10.5281/zenodo.25154444" src="https://zenodo.org/badge/DOI/10.5281/zenodo.25154444.svg"></a>
+  <a href="https://doi.org/10.5281/zenodo.25154444"><img alt="DOI 10.5281/zenodo.25154444" src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25154444-2a78d6"></a>
   <img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-2a78d6">
   <img alt="Commercial use allowed" src="https://img.shields.io/badge/commercial%20use-allowed-1baf7a">
   <img alt="CoNLL-2014 F0.5 0.506" src="https://img.shields.io/badge/CoNLL--2014%20F0.5-0.506-59636e">
