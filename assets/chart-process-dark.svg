@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="352" viewBox="0 0 880 352" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" role="img" aria-label="Training and evaluation process: teacher writes corrections, student trains in rounds, each round is examined on a held-out split, the best round is kept, final test on CoNLL-2014 and JFLEG once.">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6e7681"/></marker></defs>
+<rect x="0.5" y="0.5" width="879" height="351" rx="12" fill="#0d1117" stroke="#30363d"/>
+<text x="32" y="46" font-size="21" font-weight="700" fill="#f0f3f6">From teacher to final test</text>
+<text x="32" y="72" font-size="14" fill="#b0b8c1">Distillation from a teacher, rounds with a held-out exam, a final test on public sets.</text>
+<rect x="32" y="104" width="184" height="150" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+<circle cx="58" cy="132" r="13" fill="#3987e5"/>
+<text x="58" y="137" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="80" y="137" font-size="15" font-weight="700" fill="#f0f3f6">Teacher</text>
+<text x="48" y="176" font-size="12.5" fill="#b0b8c1">A larger language model</text>
+<text x="48" y="197" font-size="12.5" fill="#b0b8c1">writes corrected versions</text>
+<text x="48" y="218" font-size="12.5" fill="#b0b8c1">of learner-style sentences</text>
+<line x1="219" y1="179.0" x2="241" y2="179.0" stroke="#6e7681" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="244" y="104" width="184" height="150" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+<circle cx="270" cy="132" r="13" fill="#3987e5"/>
+<text x="270" y="137" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="292" y="137" font-size="15" font-weight="700" fill="#f0f3f6">Training rounds</text>
+<text x="260" y="176" font-size="12.5" fill="#b0b8c1">The student (Flan-T5-large)</text>
+<text x="260" y="197" font-size="12.5" fill="#b0b8c1">learns from the teacher's</text>
+<text x="260" y="218" font-size="12.5" fill="#b0b8c1">corrections, round by round</text>
+<line x1="431" y1="179.0" x2="453" y2="179.0" stroke="#6e7681" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="456" y="104" width="184" height="150" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+<circle cx="482" cy="132" r="13" fill="#3987e5"/>
+<text x="482" y="137" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="504" y="137" font-size="15" font-weight="700" fill="#f0f3f6">Held-out exam</text>
+<text x="472" y="176" font-size="12.5" fill="#b0b8c1">After every round: a split</text>
+<text x="472" y="197" font-size="12.5" fill="#b0b8c1">never used in training</text>
+<text x="472" y="218" font-size="12.5" fill="#b0b8c1">decides the best round</text>
+<line x1="643" y1="179.0" x2="665" y2="179.0" stroke="#6e7681" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="668" y="104" width="184" height="150" rx="10" fill="#161b22" stroke="#d6ac54" stroke-width="1.5"/>
+<circle cx="694" cy="132" r="13" fill="#d6ac54"/>
+<text x="694" y="137" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<text x="716" y="137" font-size="15" font-weight="700" fill="#f0f3f6">Final test</text>
+<text x="684" y="176" font-size="12.5" fill="#b0b8c1">CoNLL-2014 and JFLEG,</text>
+<text x="684" y="197" font-size="12.5" fill="#b0b8c1">never seen in training,</text>
+<text x="684" y="218" font-size="12.5" fill="#b0b8c1">scored after training</text>
+<path d="M548.0,256 V276 H336.0 V260" fill="none" stroke="#6e7681" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#a)"/>
+<text x="442.0" y="294" font-size="12" fill="#7d8590" text-anchor="middle">next round · stop after two rounds without gain</text>
+<text x="32" y="332" font-size="12" fill="#7d8590">Public test sets were used only for scoring, never for training. JFLEG test was looked at twice: see Limitations.</text>
+</svg>

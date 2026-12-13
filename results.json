@@ -1,0 +1,15 @@
+{
+  "model": "arsentev-ai/t5-alternative-grammar-correction",
+  "inference": {"prefix": "grammar: ", "passes": 3, "num_beams": 4, "max_length": 128},
+  "benchmarks": {
+    "conll2014_test": {"metric": "ERRANT F0.5", "sentences": 1312},
+    "jfleg_test": {"metric": "GLEU", "sentences": 747}
+  },
+  "models": {
+    "arsentev-ai/t5-alternative-grammar-correction": {"license": "MIT", "commercial_use": true, "parameters_m": 783, "conll2014_f05": 0.506, "jfleg_gleu": 0.595},
+    "vennify/t5-base-grammar-correction": {"license": "CC BY-NC-SA 4.0", "commercial_use": false, "parameters_m": 223, "conll2014_f05": 0.495, "jfleg_gleu": 0.660, "note": "trained on JFLEG, so its JFLEG score is not a held-out result"},
+    "grammarly/coedit-large": {"license": "CC BY-NC 4.0", "commercial_use": false, "parameters_m": 783, "conll2014_f05": 0.480, "jfleg_gleu": 0.587},
+    "Unbabel/gec-t5_small": {"license": "Apache-2.0", "commercial_use": true, "parameters_m": 61, "conll2014_f05": 0.540, "jfleg_gleu": 0.591}
+  },
+  "single_pass": {"conll2014_f05": 0.513, "note": "one pass scores higher on CoNLL-2014 and lower on JFLEG dev (0.543); the 3-pass setting was chosen on JFLEG dev before testing and was not changed afterwards"}
+}

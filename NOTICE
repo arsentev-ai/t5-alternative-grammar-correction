@@ -1,0 +1,6 @@
+T5 Grammar Correction (arsentev-ai/t5-alternative-grammar-correction)
+Copyright (c) 2026 Evgenii Arsentev. Licensed under the MIT License (see LICENSE).
+
+The model weights are fine-tuned from google/flan-t5-large,
+Copyright Google LLC, licensed under the Apache License, Version 2.0:
+https://www.apache.org/licenses/LICENSE-2.0

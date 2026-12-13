@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="430" viewBox="0 0 880 430" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" role="img" aria-label="CoNLL-2014 F0.5: this model 0.506, Unbabel gec-t5_small 0.540, vennify 0.495, CoEdIT-large 0.480. JFLEG GLEU: this model 0.595, Unbabel 0.591, vennify 0.660 (trained on JFLEG), CoEdIT-large 0.587.">
+<rect x="0.5" y="0.5" width="879" height="429" rx="12" fill="#0d1117" stroke="#30363d"/>
+<text x="32" y="46" font-size="21" font-weight="700" fill="#f0f3f6">Grammar correction on two public test sets</text>
+<text x="32" y="72" font-size="14" fill="#b0b8c1">Higher is better. Same scripts for every model; neither test set was used in training.</text>
+<rect x="32" y="92" width="14" height="14" rx="3" fill="#3987e5"/>
+<text x="53" y="104" font-size="13.5" fill="#f0f3f6">This model · MIT</text>
+<rect x="199.4" y="92" width="14" height="14" rx="3" fill="#199e70"/>
+<text x="220.4" y="104" font-size="13.5" fill="#f0f3f6">Open license</text>
+<rect x="337.20000000000005" y="92" width="14" height="14" rx="3" fill="#4a525c"/>
+<text x="358.20000000000005" y="104" font-size="13.5" fill="#f0f3f6">Non-commercial license</text>
+<text x="32" y="150" font-size="17" font-weight="700" fill="#f0f3f6">CoNLL-2014 test</text>
+<text x="32" y="171" font-size="12.5" fill="#7d8590">ERRANT F0.5 · 1,312 sentences</text>
+<line x1="198.0" y1="186" x2="198.0" y2="348" stroke="#21262d"/>
+<text x="198.0" y="366" font-size="11.5" fill="#7d8590" text-anchor="middle">0</text>
+<line x1="296.0" y1="186" x2="296.0" y2="348" stroke="#21262d"/>
+<text x="296.0" y="366" font-size="11.5" fill="#7d8590" text-anchor="middle">0.35</text>
+<line x1="394.0" y1="186" x2="394.0" y2="348" stroke="#21262d"/>
+<text x="394.0" y="366" font-size="11.5" fill="#7d8590" text-anchor="middle">0.7</text>
+<text x="32" y="204" font-size="13.5" font-weight="700" fill="#f0f3f6">This model</text>
+<text x="32" y="219" font-size="11" fill="#7d8590">783M · MIT</text>
+<path d="M198,196 H335.68 Q339.68,196 339.68,200 V212 Q339.68,216 335.68,216 H198 Z" fill="#3987e5"/>
+<text x="347.7" y="211" font-size="13.5" font-weight="700" fill="#f0f3f6">0.506</text>
+<text x="32" y="244" font-size="13.5" font-weight="500" fill="#b0b8c1">Unbabel gec-t5_small</text>
+<text x="32" y="259" font-size="11" fill="#7d8590">61M · Apache-2.0</text>
+<path d="M198,236 H345.20000000000005 Q349.20000000000005,236 349.20000000000005,240 V252 Q349.20000000000005,256 345.20000000000005,256 H198 Z" fill="#199e70"/>
+<text x="357.2" y="251" font-size="13.5" font-weight="400" fill="#b0b8c1">0.540</text>
+<text x="32" y="284" font-size="13.5" font-weight="500" fill="#b0b8c1">vennify t5-base</text>
+<text x="32" y="299" font-size="11" fill="#7d8590">223M · non-commercial</text>
+<path d="M198,276 H332.6 Q336.6,276 336.6,280 V292 Q336.6,296 332.6,296 H198 Z" fill="#4a525c"/>
+<text x="344.6" y="291" font-size="13.5" font-weight="400" fill="#b0b8c1">0.495</text>
+<text x="32" y="324" font-size="13.5" font-weight="500" fill="#b0b8c1">CoEdIT-large</text>
+<text x="32" y="339" font-size="11" fill="#7d8590">783M · non-commercial</text>
+<path d="M198,316 H328.4 Q332.4,316 332.4,320 V332 Q332.4,336 328.4,336 H198 Z" fill="#4a525c"/>
+<text x="340.4" y="331" font-size="13.5" font-weight="400" fill="#b0b8c1">0.480</text>
+<text x="464" y="150" font-size="17" font-weight="700" fill="#f0f3f6">JFLEG test</text>
+<text x="464" y="171" font-size="12.5" fill="#7d8590">GLEU · 747 sentences</text>
+<line x1="630.0" y1="186" x2="630.0" y2="348" stroke="#21262d"/>
+<text x="630.0" y="366" font-size="11.5" fill="#7d8590" text-anchor="middle">0</text>
+<line x1="728.0" y1="186" x2="728.0" y2="348" stroke="#21262d"/>
+<text x="728.0" y="366" font-size="11.5" fill="#7d8590" text-anchor="middle">0.35</text>
+<line x1="826.0" y1="186" x2="826.0" y2="348" stroke="#21262d"/>
+<text x="826.0" y="366" font-size="11.5" fill="#7d8590" text-anchor="middle">0.7</text>
+<text x="464" y="204" font-size="13.5" font-weight="700" fill="#f0f3f6">This model</text>
+<text x="464" y="219" font-size="11" fill="#7d8590">783M · MIT</text>
+<path d="M630,196 H792.6 Q796.6,196 796.6,200 V212 Q796.6,216 792.6,216 H630 Z" fill="#3987e5"/>
+<text x="804.6" y="211" font-size="13.5" font-weight="700" fill="#f0f3f6">0.595</text>
+<text x="464" y="244" font-size="13.5" font-weight="500" fill="#b0b8c1">Unbabel gec-t5_small</text>
+<text x="464" y="259" font-size="11" fill="#7d8590">61M · Apache-2.0</text>
+<path d="M630,236 H791.48 Q795.48,236 795.48,240 V252 Q795.48,256 791.48,256 H630 Z" fill="#199e70"/>
+<text x="803.5" y="251" font-size="13.5" font-weight="400" fill="#b0b8c1">0.591</text>
+<text x="464" y="284" font-size="13.5" font-weight="500" fill="#b0b8c1">vennify t5-base</text>
+<text x="464" y="299" font-size="11" fill="#7d8590">223M · non-commercial</text>
+<path d="M630,276 H810.8 Q814.8,276 814.8,280 V292 Q814.8,296 810.8,296 H630 Z" fill="#4a525c"/>
+<text x="822.8" y="291" font-size="13.5" font-weight="400" fill="#b0b8c1">0.660*</text>
+<text x="464" y="324" font-size="13.5" font-weight="500" fill="#b0b8c1">CoEdIT-large</text>
+<text x="464" y="339" font-size="11" fill="#7d8590">783M · non-commercial</text>
+<path d="M630,316 H790.36 Q794.36,316 794.36,320 V332 Q794.36,336 790.36,336 H630 Z" fill="#4a525c"/>
+<text x="802.4" y="331" font-size="13.5" font-weight="400" fill="#b0b8c1">0.587</text>
+<line x1="448" y1="136" x2="448" y2="366" stroke="#21262d"/>
+<text x="32" y="392" font-size="12" fill="#7d8590">* vennify was trained on JFLEG, so its JFLEG score is not a held-out result. CoNLL-2014 was used by none of the four models.</text>
+<text x="32" y="411" font-size="12" fill="#7d8590">This model: prefix "grammar: ", 3 passes, 4 beams. Parameters include embeddings.</text>
+</svg>
