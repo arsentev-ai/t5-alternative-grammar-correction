@@ -1,0 +1,68 @@
+name: Independent reproduction / eval report
+description: You ran reproduce.sh, edit_safety.py or the model on your own data. Share the numbers, matching or not.
+title: "[eval] "
+labels: ["independent result"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Confirmed reports are listed in the README under "Independent results". Numbers that do not match are just as useful as numbers that do.
+        Please share only data you are allowed to share publicly.
+  - type: dropdown
+    id: what
+    attributes:
+      label: What did you run
+      options:
+        - reproduce.sh (CoNLL-2014 / JFLEG, this model)
+        - reproduce.sh with another model (MODEL=...)
+        - edit_safety.py
+        - My own data or benchmark
+        - Speed / memory measurement
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: revision
+    attributes:
+      label: Model revision
+      description: Hugging Face commit sha you loaded (or "main" and the date), and the repository commit.
+      placeholder: "HF 7a64af874fe362b886ca242a6f0390421704d73d, GitHub v1.0.2"
+    validations:
+      required: true
+  - type: input
+    id: settings
+    attributes:
+      label: Settings
+      placeholder: "passes=1, num_beams=4, max_length=128, float32"
+    validations:
+      required: true
+  - type: textarea
+    id: results
+    attributes:
+      label: Results
+      description: Full output of the command (paste as text). For your own data, describe the data (domain, size) and the metric.
+      render: text
+    validations:
+      required: true
+  - type: dropdown
+    id: match
+    attributes:
+      label: Do the numbers match the README?
+      options:
+        - "Yes, within 0.005"
+        - "No, see the output"
+        - "Not applicable (own data)"
+    validations:
+      required: true
+  - type: textarea
+    id: env
+    attributes:
+      label: Environment
+      description: OS, CPU or GPU, Python, torch and transformers versions, run time.
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: How to credit you in the README (optional)
+      description: Name or handle and a link, or leave empty to stay anonymous.

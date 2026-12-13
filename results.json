@@ -52,7 +52,7 @@
     "jfleg_gleu": 0.583,
     "note": "one pass scores higher on CoNLL-2014 and lower on JFLEG; the 3-pass setting was chosen on JFLEG dev before testing and was not changed afterwards. The 1-pass JFLEG test score was computed after release on the unchanged weights."
   },
-  "version": "1.0.1",
+  "version": "1.0.2",
   "weights_sha256": "401a740ff9be5dde1aa4fa0b50a81b07ad78c5526b92d1b28d254123e87e157a",
   "recommended_inference": {
     "passes": 1,
@@ -84,7 +84,7 @@
     "fp16_gb_calculated": 1.57
   },
   "edit_safety": {
-    "note": "CoNLL-2014 test: sentences both annotators left unchanged (changed_correct), and sentences containing numbers (numbers_altered). Script: edit_safety.py",
+    "note": "CoNLL-2014 test: sentences both annotators left unchanged (changed_correct), and sentences containing numbers (numbers_altered). Script: edit_safety.py. Other models measured 2026-12-14 with the same script (v1.0.2).",
     "n_unchanged_by_annotators": 136,
     "n_with_numbers": 15,
     "models": {
@@ -101,6 +101,27 @@
         "changed_correct_rate": 0.162,
         "numbers_altered": 1,
         "numbers_altered_rate": 0.067
+      },
+      "vennify/t5-base-grammar-correction|1": {
+        "passes": 1,
+        "changed_correct": 11,
+        "changed_correct_rate": 0.081,
+        "numbers_altered": 2,
+        "numbers_altered_rate": 0.133
+      },
+      "Unbabel/gec-t5_small|1": {
+        "passes": 1,
+        "changed_correct": 8,
+        "changed_correct_rate": 0.059,
+        "numbers_altered": 2,
+        "numbers_altered_rate": 0.133
+      },
+      "grammarly/coedit-large|1": {
+        "passes": 1,
+        "changed_correct": 26,
+        "changed_correct_rate": 0.191,
+        "numbers_altered": 0,
+        "numbers_altered_rate": 0.0
       }
     }
   },

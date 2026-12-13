@@ -1,6 +1,6 @@
 """Correct English grammar with T5 Grammar Correction.
 
-    pip install "transformers>=4.40" torch sentencepiece
+    pip install -r requirements.txt
     python examples/quickstart.py
 """
 from transformers import AutoTokenizer, AutoModelForSeq2SeqLM

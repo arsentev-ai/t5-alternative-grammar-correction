@@ -1,6 +1,6 @@
 """Test the model on your own text and see its corrections next to vennify/t5-base-grammar-correction.
 
-    pip install "transformers>=4.40" torch sentencepiece
+    pip install -r requirements.txt
 
     python examples/compare.py --text "She don't like going to school on mondays."
     python examples/compare.py --file my_sentences.txt            # one sentence per line

@@ -4,6 +4,24 @@ All notable changes to this project are listed here. Versions follow [Semantic V
 The model weights are unchanged since 1.0.0 (SHA-256 of `model.safetensors`:
 `401a740ff9be5dde1aa4fa0b50a81b07ad78c5526b92d1b28d254123e87e157a`).
 
+## [1.0.2] - 2026-12-14
+
+Documentation and tooling only; the weights are unchanged.
+
+### Added
+- `examples/correct_long_text.py`: correct a whole text (split into sentences, batch, rejoin with paragraph breaks); sentences over 128 tokens are left unchanged instead of truncated.
+- `SECURITY.md` (private vulnerability reporting), `CONTRIBUTING.md`.
+- Issue template "Independent reproduction / eval report" and an "Independent results" section in the README.
+- Edit-safety numbers for vennify, Unbabel gec-t5_small and CoEdIT-large, measured with `edit_safety.py` (README and `results.json`).
+- README: TL;DR, comparison table "this model vs Unbabel gec-t5_small vs vennify vs CoEdIT vs an LLM", edit-safety table, Hugging Face revision pin example, statement of what is not published (training code, data, teacher).
+
+### Changed
+- 1 pass is the default everywhere in the README and the model card (headline CoNLL-2014 F0.5 0.513); 3 passes are presented as fluency mode (about 3x the time).
+- `requirements.txt` pins the exact inference versions (torch 2.15.0, transformers 5.27.1, tokenizers 0.23.3, safetensors 0.8.0, sentencepiece 0.2.3, huggingface_hub 2.7.0).
+
+### Fixed
+- `evaluate.py` docstring: JFLEG test has 748 sentences (was 747).
+
 ## [1.0.1] - 2026-12-13
 
 ### Added

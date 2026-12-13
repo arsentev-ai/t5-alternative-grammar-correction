@@ -2,15 +2,15 @@ cff-version: 1.2.0
 message: "If you use this model, please cite it as below."
 type: software
 title: "T5 Grammar Correction: an open MIT-licensed alternative to vennify/t5-base-grammar-correction"
-abstract: "T5 Grammar Correction by Evgenii Arsentev is an open, MIT-licensed sequence-to-sequence model (Flan-T5-large, 783M parameters) that corrects grammatical errors in English sentences. It accepts the same 'grammar: ' prefix as vennify/t5-base-grammar-correction and can replace it without code changes. On the CoNLL-2014 test set it scores 0.506 ERRANT F0.5 (vennify 0.495, CoEdIT-large 0.480, Unbabel gec-t5_small 0.540); on the JFLEG test set it scores 0.595 GLEU. It is an independent model, not affiliated with or endorsed by the authors of vennify, CoEdIT or Unbabel gec-t5."
+abstract: "T5 Grammar Correction by Evgenii Arsentev is an open, MIT-licensed sequence-to-sequence model (Flan-T5-large, 783M parameters) that corrects grammatical errors in English sentences. It accepts the same 'grammar: ' prefix as vennify/t5-base-grammar-correction and can replace it without code changes. On the CoNLL-2014 test set it scores 0.513 ERRANT F0.5 with the default single pass (vennify 0.495, CoEdIT-large 0.480, Unbabel gec-t5_small 0.540); with 3 passes (fluency mode) it scores 0.595 GLEU on the JFLEG test set. It is an independent model, not affiliated with or endorsed by the authors of vennify, CoEdIT or Unbabel gec-t5."
 authors:
   - family-names: Arsentev
     given-names: Evgenii
     orcid: "https://orcid.org/0000-0002-9120-7298"
     website: "https://arsentev.ai"
-version: "1.0.0"
+version: "1.0.2"
 doi: "10.5281/zenodo.25154444"
-date-released: "2026-12-13"
+date-released: "2026-12-14"
 license: MIT
 repository-code: "https://github.com/arsentev-ai/t5-alternative-grammar-correction"
 url: "https://huggingface.co/arsentev-ai/t5-alternative-grammar-correction"

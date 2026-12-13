@@ -1,6 +1,6 @@
 """Reproduce the scores in results.json.
 
-JFLEG test (747 sentences), GLEU:
+JFLEG test (748 sentences), GLEU:
     Download gleu.py from the official JFLEG repository (https://github.com/keisks/jfleg, eval/gleu.py)
     into this folder, then:
     python evaluate.py jfleg --model arsentev-ai/t5-alternative-grammar-correction --passes 3
